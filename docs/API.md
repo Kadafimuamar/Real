@@ -7,3 +7,16 @@ Import directly from finance.mjs (ES modules, Node.js 20+ or modern browsers). N
 - paymentSchedule(total,paid): returns paid, outstanding, overpaid.
 
 See finance.test.mjs for examples. Only use synthetic or properly authorised data. No official rates are embedded.
+
+# Pay fixation API
+Import from pay.mjs. `promotionPay({lowerCells, higherCells, currentPay})` takes whole-rupee amounts and returns:
+
+- `fromPromotion`: `{notional, pay}`
+- `fromNextIncrement`: `{interimPay, interimEqualCellExists, notional, pay}`, or `null` if the lower level has no second increment cell
+
+# Presumptive 8th CPC API
+Import from cpc8.mjs. Estimate only.
+
+- `estimate8({level, basic, daPercent, factor})`: presumptive basic and change over present basic plus DA
+- `factorLike7thCPC(daPercent)`: factor giving the same real rise as the 7th CPC
+- `cells7(level)`: 7th CPC pay cells for a level
