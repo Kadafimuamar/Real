@@ -13,3 +13,10 @@ Import from pay.mjs. `promotionPay({lowerCells, higherCells, currentPay})` takes
 
 - `fromPromotion`: `{notional, pay}`
 - `fromNextIncrement`: `{interimPay, interimEqualCellExists, notional, pay}`, or `null` if the lower level has no second increment cell
+
+# Presumptive 8th CPC API
+Import from cpc8.mjs. Estimate only.
+
+- `estimate8({level, basic, daPercent, factor})`: presumptive basic and change over present basic plus DA
+- `factorLike7thCPC(daPercent)`: factor giving the same real rise as the 7th CPC
+- `cells7(level)`: 7th CPC pay cells for a level

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Presumptive 8th CPC pay | OpenGov India</title>
+<style>
+body{font:17px system-ui,sans-serif;background:#f4f6f8;color:#172b40;max-width:760px;margin:auto;padding:24px}
+form{background:#fff;border:1px solid #d7dfe7;border-radius:12px;padding:20px}
+label{display:block;margin:0 0 16px}
+input,select{box-sizing:border-box;width:100%;padding:10px;margin-top:4px;border:1px solid #778899;border-radius:5px;font:inherit;background:#fff;color:inherit}
+.notice{background:#fff4d6;border:1px solid #d9a520;border-radius:8px;padding:14px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid #d7dfe7;vertical-align:top}
+@media(max-width:480px){form{padding:14px}table{font-size:13px}th,td{padding-right:5px}}
+a{color:#125e59}
+</style>
+<p><a href="index.html">All calculators</a></p>
+<h1>Presumptive 8th CPC pay</h1>
+<p class="notice"><strong>Estimate only.</strong> As of December 2026, no 8th CPC fitment factor or pay matrix has been announced. Do not use these figures for official pay fixation or financial commitments.</p>
+<form id="form">
+<label>Present 7th CPC level<select id="level"></select></label>
+<label>Present basic pay<select id="basic"></select></label>
+<label>DA rate (%)<input id="da" inputmode="decimal" value="63"></label>
+<label>Your own fitment factor (optional)<input id="own" inputmode="decimal" placeholder="2.15"></label>
+<div id="result" aria-live="polite"></div>
+</form>
+<h2>How it works</h2>
+<p>Present basic is multiplied by the factor, then placed at the equal or next higher cell of a presumptive level. That level starts at the present entry pay times the factor, and each cell is 3% above the last, as in the 7th CPC.</p>
+<p>The 7th CPC factor of 2.57 was set when DA was 125%. "Same real rise" applies that proportion to the DA rate entered above.</p>
+<p>The change compares presumptive basic with present basic plus DA, assuming DA restarts at zero. HRA, transport allowance, deductions and arrears are not included. Nothing you enter leaves this device.</p>
+<script type="module" src="cpc8-ui.mjs"></script>
+</html>

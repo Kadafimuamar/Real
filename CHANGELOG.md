@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.0
+- Added presumptive 8th CPC pay estimator (module, page and tests). No official factor or matrix exists yet.
+
 ## 0.3.0
 - Added pay fixation on promotion (module, page and 19 tests).
 - Made the package publishable to npm.

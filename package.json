@@ -1,14 +1,15 @@
 {
   "name": "opengov-india",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "type": "module",
   "exports": {
     ".": "./calc.mjs",
     "./finance": "./finance.mjs",
-    "./pay": "./pay.mjs"
+    "./pay": "./pay.mjs",
+    "./cpc8": "./cpc8.mjs"
   },
   "scripts": {
-    "test": "node --test tests.mjs finance.test.mjs pay.test.mjs",
+    "test": "node --test tests.mjs finance.test.mjs pay.test.mjs cpc8.test.mjs",
     "start": "python3 -m http.server 8000"
   },
   "license": "MIT",
@@ -31,6 +32,7 @@
     "calc.mjs",
     "finance.mjs",
     "pay.mjs",
+    "cpc8.mjs",
     "docs/API.md",
     "docs/METHODOLOGY.md"
   ]

@@ -5,7 +5,8 @@ An independent, MIT-licensed toolkit for transparent public-administration arith
 ## Quick start
 Run `python3 -m http.server 8000` in this directory and open http://localhost:8000. No external dependencies or account required. Run `npm test` with Node 20+.
 
-## Features (0.3.0)
+## Features (0.4.0)
+- Presumptive 8th CPC pay, an estimate using the 7th CPC method (open cpc8.html).
 - Pay fixation on promotion, comparing both FR 22(I)(a)(1) options (open pay.html).
 - Pay increment lookup using a user-supplied ordered pay matrix.
 - Deputation allowance estimate using user-supplied rate and ceiling.
@@ -13,7 +14,7 @@ Run `python3 -m http.server 8000` in this directory and open http://localhost:80
 - Weighted bid arithmetic using configurable weights summing to 100%.
 
 - Exact-paise grant reconciliation, comparative bid totals, invoice matching, payment schedules (open finance.html).
-- Reusable JavaScript API, JSON export and 51 regression test cases.
+- Reusable JavaScript API, JSON export and 83 regression test cases.
 
 See [API reference](docs/API.md), [methodology](docs/METHODOLOGY.md), [adoption and validation](docs/ADOPTION.md), and [changelog](CHANGELOG.md).
 
