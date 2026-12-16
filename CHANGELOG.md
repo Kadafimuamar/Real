@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0
+- Added pay fixation on promotion (module, page and 19 tests).
+- Made the package publishable to npm.
+- Added starter tasks for contributors.
+
 ## 0.2.0
 - Added exact-paise grant reconciliation, bid comparison, invoice matching and payment schedules.
 - Added finance browser lab with JSON export and reusable module API.
